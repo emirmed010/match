@@ -1,0 +1,5 @@
+{
+  "name": "AI Football Match Analyst",
+  "description": "An intelligent tool that analyzes upcoming football matches. Users specify two teams and a league, and the AI uses Google Search to find the latest real-world data to provide a detailed, expert analysis and prediction report.",
+  "requestFramePermissions": []
+}
